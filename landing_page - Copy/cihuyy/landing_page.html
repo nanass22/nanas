@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Landing Page Modern</title>
+
+    <style>
+        /* RESET */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            background: #ffb0b0;
+            color: #ffbcbc;
+        }
+
+        /* ==========================
+           NAVBAR
+        ========================== */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 25px;
+            background: #ffffff;
+        }
+
+        .navbar .logo img {
+            height: 40px;
+            width: auto;
+        }
+
+        .nav-menu {
+            display: flex;
+            gap: 20px;
+            list-style: none;
+        }
+
+        .nav-menu li a {
+            color: rgb(90, 158, 248);
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .nav-menu li a:hover {
+            color: #00C6FF;
+        }
+
+        /* ==========================
+           HERO SECTIONS
+        ========================== */
+        .hero1, .hero5 {
+            height: 100vh;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+
+            text-align: center;
+            padding: 0 20px;
+            color: white;
+            position: relative;
+        }
+
+        .hero1::before, .hero5::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: rgba(0, 0, 0, 0.35);
+            z-index: 1;
+        }
+
+        .hero1 > *, .hero5 > * {
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero1 { background-image: url("ghibli1.jpg"); }
+        .hero5 { background-image: url("ghibli2.jpg"); }
+
+        /* Hero2, Hero3, Hero4 dengan gambar di samping */
+        .hero2, .hero3, .hero4 {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            background: #fff7dd;
+        }
+
+        /* Overlay supaya teks lebih terbaca */
+        .hero2::before, .hero3::before, .hero4::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: rgba(0,0,0,0.35);
+            z-index: 1;
+        }
+
+        .hero-content {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 40px;
+            max-width: 1000px;
+            width: 100%;
+            padding: 0 20px;
+            z-index: 2;
+        }
+
+        .hero-content.reverse {
+            flex-direction: row-reverse;
+        }
+
+        .hero-text {
+            flex: 1;
+            color: white;
+            text-align: left;
+        }
+
+        .hero-text h1 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        .hero-text p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+        }
+
+        .hero-text a {
+            background: white;
+            color: #ecc89e;
+            padding: 12px 30px;
+            border-radius: 30px;
+            font-weight: bold;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .hero-text a:hover {
+            background: #0056b3;
+            color: white;
+        }
+
+        .hero-image {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+        }
+
+        .hero-image img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 15px;
+        }
+
+        /* ==========================
+           ABOUT SECTION
+        ========================== */
+        .about {
+            padding: 80px 20px;
+            text-align: center;
+            background: white;
+        }
+
+        .about h2 {
+            font-size: 2rem;
+            color: #797674;
+            margin-bottom: 20px;
+        }
+
+        .about p {
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.7;
+            color: #555;
+        }
+
+        /* ==========================
+           FOOTER
+        ========================== */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #797674;
+            color: white;
+        }
+
+        /* ==========================
+           RESPONSIVE
+        ========================== */
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none;
+            }
+
+            .hero1 h1, .hero5 h1 {
+                font-size: 2.2rem;
+            }
+
+            .hero-content {
+                flex-direction: column;
+            }
+
+            .hero-text {
+                text-align: center;
+            }
+
+            .hero-image {
+                margin-top: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <a href="#" class="logo">
+            <img src="ghibli3.jpg" alt="Logo Website">
+        </a>
+        <ul class="nav-menu">
+            <li><a href="#home1">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#home5">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO 1 -->
+    <section class="hero1" id="home1">
+        <h1>Selamat Datang di BrandKu</h1>
+        <p>Kami membantu bisnis Anda tumbuh lebih cepat dengan solusi digital modern dan desain yang menarik.</p>
+        <a href="#about">Pelajari Lebih Lanjut</a>
+    </section>
+
+    <!-- HERO 2 -->
+    <section class="hero2" id="home2">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Membangun Identitas Digital</h1>
+                <p>Kami membuat tampilan digital Anda lebih profesional dan memikat.</p>
+                <a href="#about">Pelajari Lebih Lanjut</a>
+            </div>
+            <div class="hero-image">
+                <img src="ghibli6.jpg" alt="Hero 2 Image">
+            </div>
+        </div>
+    </section>
+
+    <!-- HERO 3 -->
+    <section class="hero3" id="home3">
+        <div class="hero-content reverse">
+            <div class="hero-text">
+                <h1>Solusi Bisnis Kreatif</h1>
+                <p>Kami memadukan desain estetis dan strategi modern untuk bisnis Anda.</p>
+                <a href="#about">Pelajari Lebih Lanjut</a>
+            </div>
+            <div class="hero-image">
+                <img src="ghibli.jpg" alt="Hero 3 Image">
+            </div>
+        </div>
+    </section>
+
+    <!-- HERO 4 -->
+    <section class="hero4" id="home4">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Efisiensi & Teknologi</h1>
+                <p>Automasi dan teknologi modern untuk membantu bisnis berkembang lebih cepat.</p>
+                <a href="#about">Pelajari Lebih Lanjut</a>
+            </div>
+            <div class="hero-image">
+                <img src="ghibli5.jpg" alt="Hero 4 Image">
+            </div>
+        </div>
+    </section>
+
+    <!-- HERO 5 -->
+    <section class="hero5" id="home5">
+        <h1>Mulai Perjalanan Digitalmu</h1>
+        <p>Tingkatkan kehadiran digital Anda dengan desain dan branding yang kuat.</p>
+        <a href="#about">Pelajari Lebih Lanjut</a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+        <h2>Tentang Kami</h2>
+        <p>
+            BrandKu adalah tim kreatif yang fokus pada solusi digital modern,
+            mulai dari desain website, branding, hingga strategi pemasaran online.
+            Kami membantu bisnis tampil lebih profesional, menarik, dan berdampak.
+        </p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 BrandKu — Semua Hak Dilindungi</p>
+    </footer>
+
+</body>
+</html>
